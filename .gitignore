@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.vscode
+.env
+venv/
+energy_news_classifier/
+energy_news_classifier_ner/
+results/
+logs/
+*.png
+news_data/
+*.zip

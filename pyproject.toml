@@ -1,0 +1,22 @@
+[project]
+name = "custom-ner-classification-multitask"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "transformers>=4.36.0",
+    "datasets",
+    "accelerate",
+    "evaluate",
+    "scikit-learn",
+    "pandas",
+    "numpy",
+    "nltk",
+    "tqdm",
+    "python-dotenv",
+    "huggingface-hub",
+    "matplotlib",
+    "kaggle",
+]
